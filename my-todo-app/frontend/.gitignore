@@ -1,0 +1,39 @@
+# 🧠 Dependências
+node_modules/
+
+# ⚙️ Ambiente
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+
+# ⚙️ Build e cache
+build/
+dist/
+.cache/
+coverage/
+
+# 🧾 Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 💾 Arquivos temporários
+*.log
+*.tmp
+*.swp
+
+# 🧰 Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# ⚡ VS Code / IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# 🔧 Configuração do editor
+*.bak

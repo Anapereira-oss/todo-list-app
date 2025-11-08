@@ -1,0 +1,22 @@
+# 🧠 Dependências
+node_modules/
+
+# ⚙️ Configurações de ambiente
+.env
+
+# 🧩 Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 📦 Build outputs
+dist/
+build/
+
+# 🧰 Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# 🧾 Outros arquivos temporários
+*.tmp
+*.log
